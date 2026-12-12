@@ -1,0 +1,21 @@
+{
+  "name": "SINGULARITY",
+  "short_name": "SINGULARITY",
+  "description": "Alimenta una anomalía gravitacional, curva el espacio y descubre qué hay detrás del vacío.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070a",
+  "theme_color": "#05070a",
+  "categories": ["games"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
